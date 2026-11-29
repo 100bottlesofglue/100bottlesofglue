@@ -4,3 +4,5 @@
 remaking this cus its sooo uglee :/ art by [luke](https://github.com/buildermonyaoi)
 
 [rentry](https://rentry.co/slingshot) + [atabook](https://dol9hins.atabook.org/)
+
+im still niche right
