@@ -6,3 +6,11 @@ remaking this cus its sooo uglee :/ art by [luke](https://github.com/buildermony
 [rentry](https://rentry.co/slingshot) + [atabook](https://dol9hins.atabook.org/)
 
 im still niche right
+
+before i update this, heres a byi
+
+i freely hide people even for the littlest things, i regularly clean out my friendlist so if i unadd you just whisper me and ill add you back, i get easily irritated okok? you can find me always near my party (lalalegion and mafi ROFL) they call me 007 , 0 care 0 medical help 7 mental illnesses, most of the time im really sarcastic so dont take my words seriously lol
+
+also i fictkin spoke to cope wowww thanks guys! idc abt dbls but iwc or just dni at all
+
+love my friends in my following
