@@ -3,7 +3,7 @@
 
 remaking this cus its sooo uglee :/ art by [luke](https://github.com/buildermonyaoi)
 
-[rentry](https://rentry.co/slingshot) + [atabook](https://dol9hins.atabook.org/)
+[rentry](https://rentry.co/slingshot) + [atabook](https://dol9hins.atabook.org/) + [color my tree](https://colormytree.me/2026/01JE8GFF5GMAEG96XBECM8GNVC)
 
 im still niche right
 
