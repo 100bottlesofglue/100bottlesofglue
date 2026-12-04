@@ -16,9 +16,14 @@ also i fictkin spoke to cope wowww thanks guys! idc abt dbls but iwc or just dni
 love my friends in my following
 
 ACCOUNT RULES:
+
 SPOKEISHERE GLAZE = MANDATORY
-MAPIC GLAZE = MANDATORY
+
+MAPPIC GLAZE = MANDATORY
+
 JAMATOP GLAZE = MANDATORY
+
 JUMPERWHO GLAZE = MANDATORY 
+
 
 NO EXCEPTIONS
