@@ -1,7 +1,7 @@
 <img src="https://file.garden/aYcjB7qxDC3tLALZ/github/watermelons" width="450" align="center"> 
 <img src="https://komarev.com/ghpvc/?username=100bottlesofglue&style=flat-square&color=B6B9B2&label=george+jr" alt="profile view counter" width="100" align="center">
 
-remaking this cus its sooo uglee :/ art by [luke](https://github.com/buildermonyaoi)
+remaking this cus its sooo uglee :/ art by [luke](https://github.com/buildermonyaoi) & pfp by [andrew](https://github.com/swoocket) both ai generated
 
 [rentry](https://rentry.co/slingshot) + [atabook](https://dol9hins.atabook.org/) + [color my tree](https://colormytree.me/2026/01JE8GFF5GMAEG96XBECM8GNVC)
 
